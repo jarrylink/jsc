@@ -3,11 +3,10 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0, viewport-fit=cover, user-scalable=yes">
-    <title>KTNJSC - Katsina State Judicial Service Commission | Official Website</title>
+    <title>JSCKTN - Katsina State Judicial Service Commission</title>
+    <link rel="icon" type="image/png" href="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601401/ktnjsc_qxwswm.png">
     <script src="https://cdn.tailwindcss.com"></script>
     <script src="https://unpkg.com/lucide@latest"></script>
-    <link rel="preconnect" href="https://fonts.googleapis.com">
-    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600;700&family=Inter:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;0,800;1,400&display=swap" rel="stylesheet">
     <style>
         * { margin: 0; padding: 0; box-sizing: border-box; }
@@ -15,7 +14,6 @@
         .font-serif { font-family: 'Playfair Display', serif; }
         .font-cormorant { font-family: 'Cormorant Garamond', serif; }
         
-        /* Dark Premium Background */
         .bg-dark-premium {
             position: fixed;
             top: 0;
@@ -23,7 +21,7 @@
             width: 100%;
             height: 100%;
             z-index: -2;
-            background: radial-gradient(ellipse at 20% 30%, #1a1f2e 0%, #0a0c14 100%);
+            background: radial-gradient(ellipse at 20% 30%, #0f2a1f 0%, #051007 100%);
         }
         .floating-shapes {
             position: fixed;
@@ -37,51 +35,50 @@
         }
         .shape {
             position: absolute;
-            background: radial-gradient(circle, rgba(212, 175, 55, 0.08) 0%, rgba(212, 175, 55, 0.02) 100%);
+            background: radial-gradient(circle, rgba(74, 122, 54, 0.12) 0%, rgba(46, 125, 50, 0.03) 100%);
             border-radius: 50%;
             filter: blur(80px);
             animation: driftSlow 30s infinite alternate ease-in-out;
         }
-        .shape-1 { width: 60vw; height: 60vw; top: -20%; left: -20%; background: rgba(212, 175, 55, 0.06); animation-duration: 35s; }
-        .shape-2 { width: 50vw; height: 50vw; bottom: -15%; right: -15%; background: rgba(180, 130, 50, 0.05); animation-duration: 40s; animation-delay: -5s; }
-        .shape-3 { width: 40vw; height: 40vw; top: 40%; left: 60%; background: rgba(212, 175, 55, 0.04); animation-duration: 28s; }
+        .shape-1 { width: 60vw; height: 60vw; top: -20%; left: -20%; background: rgba(46, 125, 50, 0.08); animation-duration: 35s; }
+        .shape-2 { width: 50vw; height: 50vw; bottom: -15%; right: -15%; background: rgba(56, 102, 65, 0.06); animation-duration: 40s; animation-delay: -5s; }
+        .shape-3 { width: 40vw; height: 40vw; top: 40%; left: 60%; background: rgba(74, 122, 54, 0.05); animation-duration: 28s; animation-delay: -2s; }
         
         @keyframes driftSlow {
             0% { transform: translate(0, 0) scale(1); }
             100% { transform: translate(5%, 8%) scale(1.1); }
         }
         
-        /* Premium Glass Cards - Dark Theme */
-        .glass-premium { background: rgba(18, 22, 35, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(212, 175, 55, 0.25); }
+        .glass-premium { background: rgba(18, 28, 20, 0.75); backdrop-filter: blur(12px); border: 1px solid rgba(74, 122, 54, 0.4); }
         .glass-card-premium { 
-            background: linear-gradient(135deg, rgba(25, 30, 45, 0.85) 0%, rgba(20, 24, 38, 0.9) 100%);
+            background: linear-gradient(135deg, rgba(25, 40, 28, 0.85) 0%, rgba(15, 28, 18, 0.9) 100%);
             backdrop-filter: blur(12px);
-            border: 1px solid rgba(212, 175, 55, 0.3);
+            border: 1px solid rgba(74, 122, 54, 0.45);
             transition: all 0.4s cubic-bezier(0.2, 0.95, 0.4, 1.05);
             box-shadow: 0 15px 35px rgba(0, 0, 0, 0.3);
         }
         .glass-card-premium:hover { 
             transform: translateY(-6px); 
-            border-color: rgba(212, 175, 55, 0.7);
-            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4), 0 0 0 1px rgba(212, 175, 55, 0.2);
+            border-color: rgba(74, 122, 54, 0.9);
+            box-shadow: 0 25px 45px rgba(0, 0, 0, 0.4);
         }
         
-        .text-gold { background: linear-gradient(135deg, #e6c87a 0%, #d4af37 40%, #c9a03d 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
-        .bg-gold-gradient { background: linear-gradient(135deg, #d4af37 0%, #b88b2e 100%); }
+        .text-green-accent { color: #6fbf4c; }
+        .text-gradient-green { background: linear-gradient(135deg, #8bc34a 0%, #6fbf4c 40%, #4caf50 100%); -webkit-background-clip: text; background-clip: text; color: transparent; }
         .btn-premium { 
-            background: linear-gradient(135deg, #d4af37 0%, #b88b2e 100%);
+            background: linear-gradient(135deg, #4caf50 0%, #2e7d32 100%);
             transition: all 0.3s ease;
-            box-shadow: 0 8px 20px rgba(212, 175, 55, 0.3);
+            box-shadow: 0 8px 20px rgba(76, 175, 80, 0.3);
         }
-        .btn-premium:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(212, 175, 55, 0.45); filter: brightness(1.05); }
-        .btn-outline-premium { border: 1.5px solid #d4af37; background: transparent; transition: all 0.3s; color: #d4af37; }
-        .btn-outline-premium:hover { background: rgba(212, 175, 55, 0.12); border-color: #e6c87a; color: #e6c87a; }
+        .btn-premium:hover { transform: translateY(-2px); box-shadow: 0 12px 30px rgba(76, 175, 80, 0.45); }
+        .btn-outline-premium { border: 1.5px solid #6fbf4c; background: transparent; transition: all 0.3s; color: #6fbf4c; }
+        .btn-outline-premium:hover { background: rgba(111, 191, 76, 0.12); border-color: #8bc34a; color: #8bc34a; }
         
-        .nav-premium { background: rgba(10, 12, 20, 0.92); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(212, 175, 55, 0.3); }
+        .nav-premium { background: rgba(5, 16, 7, 0.92); backdrop-filter: blur(20px); border-bottom: 1px solid rgba(74, 122, 54, 0.4); }
         .nav-link-premium { position: relative; color: #cbd5e1; }
-        .nav-link-premium::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, #d4af37, #f3e5ab); transition: width 0.35s ease; }
+        .nav-link-premium::after { content: ''; position: absolute; bottom: -4px; left: 0; width: 0; height: 2px; background: linear-gradient(90deg, #6fbf4c, #8bc34a); transition: width 0.35s ease; }
         .nav-link-premium:hover::after { width: 100%; }
-        .nav-link-premium:hover { color: #d4af37; }
+        .nav-link-premium:hover { color: #8bc34a; }
         
         .reveal, .reveal-left, .reveal-right, .scale-in { opacity: 0; transition: all 0.8s cubic-bezier(0.2, 0.9, 0.3, 1.1); }
         .reveal { transform: translateY(35px); }
@@ -90,31 +87,51 @@
         .scale-in { transform: scale(0.95); }
         .reveal.active, .reveal-left.active, .reveal-right.active, .scale-in.active { opacity: 1; transform: translateX(0) translateY(0) scale(1); }
         
-        .mobile-menu { position: fixed; top: 0; right: 0; width: 85%; max-width: 320px; height: 100vh; background: #0f111a; backdrop-filter: blur(0px); transform: translateX(100%); transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1); z-index: 1000; overflow-y: auto; box-shadow: -5px 0 40px rgba(0,0,0,0.6); border-left: 1px solid rgba(212,175,55,0.3); }
+        .mobile-menu { position: fixed; top: 0; right: 0; width: 85%; max-width: 320px; height: 100vh; background: #0a1a0e; transform: translateX(100%); transition: transform 0.35s cubic-bezier(0.2, 0.9, 0.4, 1.1); z-index: 1000; overflow-y: auto; box-shadow: -5px 0 40px rgba(0,0,0,0.6); border-left: 1px solid rgba(111,191,76,0.4); }
         .mobile-menu.active { transform: translateX(0); }
-        .mobile-menu a { color: #e2e8f0; border-bottom: 1px solid rgba(212,175,55,0.2); padding: 1rem 0; display: block; font-size: 1.1rem; }
-        .mobile-menu a:hover { color: #d4af37; }
+        .mobile-menu a { color: #e2e8f0; border-bottom: 1px solid rgba(111,191,76,0.3); padding: 1rem 0; display: block; font-size: 1.1rem; }
+        .mobile-menu a:hover { color: #8bc34a; }
+        #close-menu { color: white !important; }
         
-        .section-divider-gold { width: 80px; height: 3px; background: linear-gradient(90deg, #d4af37, #f3e5ab, #d4af37); margin: 1rem auto; border-radius: 3px; }
-        .img-frame-premium { border-radius: 20px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.4); border: 1px solid rgba(212,175,55,0.2); }
+        .section-divider-green { width: 80px; height: 3px; background: linear-gradient(90deg, #6fbf4c, #8bc34a, #4caf50); margin: 1rem auto; border-radius: 3px; }
+        .img-frame-premium { border-radius: 20px; overflow: hidden; box-shadow: 0 15px 35px rgba(0,0,0,0.4); border: 1px solid rgba(111,191,76,0.3); }
         .img-hover-premium { transition: transform 0.5s ease; width: 100%; height: 100%; object-fit: cover; }
         .img-hover-premium:hover { transform: scale(1.03); }
         
         ::-webkit-scrollbar { width: 8px; }
-        ::-webkit-scrollbar-track { background: #1a1e2c; }
-        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #d4af37, #9b7b2c); border-radius: 10px; }
+        ::-webkit-scrollbar-track { background: #1a2a1a; }
+        ::-webkit-scrollbar-thumb { background: linear-gradient(180deg, #6fbf4c, #2e7d32); border-radius: 10px; }
         
-        /* Image containers fix */
-        .img-container { width: 100%; height: 280px; overflow: hidden; border-radius: 16px 16px 0 0; }
-        .img-container img { width: 100%; height: 100%; object-fit: cover; object-position: center; }
-        
-        @media (max-width: 768px) {
-            .img-container { height: 220px; }
-            .text-center-mobile { text-align: center; }
+        .img-square-container {
+            width: 100%;
+            aspect-ratio: 1 / 1;
+            overflow: hidden;
+            border-radius: 20px 20px 0 0;
+        }
+        .img-square-container img {
+            width: 100%;
+            height: 100%;
+            object-fit: cover;
+            object-position: center top;
         }
         
-        .gold-border-bottom { border-bottom: 2px solid rgba(212,175,55,0.4); }
+        @media (max-width: 768px) {
+            .img-square-container { aspect-ratio: 1 / 1; }
+        }
+        
         .stat-number { font-feature-settings: "tnum"; font-variant-numeric: tabular-nums; }
+        .float { animation: float 6s ease-in-out infinite; }
+        @keyframes float { 0%, 100% { transform: translateY(0px); } 50% { transform: translateY(-20px); } }
+        
+        .read-more-content { max-height: 150px; overflow: hidden; transition: max-height 0.5s ease; position: relative; }
+        .read-more-content.expanded { max-height: 3000px; }
+        .read-more-btn { cursor: pointer; display: inline-flex; align-items: center; gap: 6px; color: #6fbf4c; font-size: 0.875rem; font-weight: 500; margin-top: 0.75rem; transition: color 0.2s; }
+        .read-more-btn:hover { color: #8bc34a; }
+        .read-more-btn i { transition: transform 0.2s; }
+        .read-more-btn.expanded i { transform: rotate(180deg); }
+        
+        /* Hero spacing fix - 10px between logo and header */
+        .hero-spacing { margin-top: 10px; }
     </style>
 </head>
 <body>
@@ -131,9 +148,9 @@
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
         <div class="flex justify-between items-center h-16 md:h-20">
             <div class="flex items-center space-x-3 md:space-x-4">
-                <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601401/ktnjsc_qxwswm.png" alt="KTNJSC Logo" class="h-10 md:h-14 w-auto drop-shadow-lg">
+                <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601401/ktnjsc_qxwswm.png" alt="JSCKTN Logo" class="h-10 md:h-14 w-auto drop-shadow-lg">
                 <div class="hidden sm:block">
-                    <h1 class="font-cormorant text-base md:text-xl font-bold text-gold tracking-wide">KTNJSC</h1>
+                    <h1 class="font-cormorant text-base md:text-xl font-bold text-green-accent tracking-wide">JSCKTN</h1>
                     <p class="text-[9px] md:text-[10px] text-gray-400 tracking-wider">Katsina State Judicial Service Commission</p>
                 </div>
             </div>
@@ -143,49 +160,48 @@
                 <a href="#leadership" class="nav-link-premium text-sm font-medium transition">Leadership</a>
                 <a href="#functions" class="nav-link-premium text-sm font-medium transition">Functions</a>
                 <a href="#news" class="nav-link-premium text-sm font-medium transition">News</a>
-                <a href="#contact" class="btn-premium px-5 py-2 rounded-full text-sm font-semibold text-black shadow-lg">Contact Us</a>
+                <a href="#contact" class="btn-premium px-5 py-2 rounded-full text-sm font-semibold text-white shadow-lg">Contact Us</a>
             </div>
             <button class="md:hidden text-gray-300 z-50" id="mobile-menu-btn"><i data-lucide="menu" class="w-6 h-6"></i></button>
         </div>
     </div>
-    
     <div class="mobile-menu" id="mobile-menu">
         <div class="p-6 pt-20">
-            <button class="absolute top-5 right-5 text-gold" id="close-menu"><i data-lucide="x" class="w-7 h-7"></i></button>
+            <button class="absolute top-5 right-5 text-white" id="close-menu"><i data-lucide="x" class="w-7 h-7"></i></button>
             <div class="space-y-2">
                 <a href="#home" class="text-lg font-serif py-3 block">Home</a>
                 <a href="#about" class="text-lg font-serif py-3 block">About</a>
                 <a href="#leadership" class="text-lg font-serif py-3 block">Leadership</a>
                 <a href="#functions" class="text-lg font-serif py-3 block">Functions</a>
                 <a href="#news" class="text-lg font-serif py-3 block">News</a>
-                <a href="#contact" class="text-lg font-serif py-3 block text-gold">Contact</a>
+                <a href="#contact" class="text-lg font-serif py-3 block text-green-accent">Contact</a>
             </div>
         </div>
     </div>
 </nav>
 
-<!-- Hero Section -->
+<!-- Hero Section with 10px spacing between logo and header -->
 <section id="home" class="relative min-h-screen flex items-center pt-20 pb-16 overflow-hidden">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10 w-full">
         <div class="flex flex-col items-center text-center">
-            <div class="mb-6 reveal">
-                <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601401/ktnjsc_qxwswm.png" alt="KTNJSC Official Emblem" class="h-28 md:h-36 w-auto mx-auto drop-shadow-2xl">
+            <div class="reveal hero-spacing">
+                <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601401/ktnjsc_qxwswm.png" alt="JSCKTN Official Emblem" class="h-28 md:h-36 w-auto mx-auto drop-shadow-2xl">
             </div>
-            <div class="space-y-6 max-w-4xl reveal">
-                <div class="inline-flex items-center space-x-2 glass-premium px-4 py-2 rounded-full border border-gold/40 mx-auto">
-                    <span class="w-2 h-2 bg-gold rounded-full animate-pulse"></span>
+            <div class="space-y-6 max-w-4xl reveal mt-2">
+                <div class="inline-flex items-center space-x-2 glass-premium px-4 py-2 rounded-full border border-green-accent/40 mx-auto">
+                    <span class="w-2 h-2 bg-green-accent rounded-full animate-pulse"></span>
                     <span class="text-xs text-gray-300 tracking-wide">ESTABLISHED 1987 | CONSTITUTIONAL MANDATE</span>
                 </div>
-                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-white">Katsina State <span class="text-gold">Judicial Service</span> Commission</h1>
+                <h1 class="font-serif text-4xl sm:text-5xl md:text-6xl lg:text-7xl font-bold leading-tight text-white">Katsina State <span class="text-gradient-green">Judicial Service</span> Commission</h1>
                 <p class="text-base md:text-lg text-gray-300 max-w-2xl mx-auto leading-relaxed">Upholding judicial independence, transparency in appointments, and excellence in justice delivery across the Katsina State judiciary.</p>
                 <div class="flex flex-wrap gap-4 justify-center pt-4">
-                    <a href="#about" class="btn-premium px-6 md:px-8 py-3 md:py-4 rounded-full font-semibold text-black inline-flex items-center space-x-2 shadow-xl">Explore Mandate <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
+                    <a href="#about" class="btn-premium px-6 md:px-8 py-3 md:py-4 rounded-full font-semibold text-white inline-flex items-center space-x-2 shadow-xl">Explore Mandate <i data-lucide="arrow-right" class="w-4 h-4"></i></a>
                     <a href="#leadership" class="btn-outline-premium px-6 md:px-8 py-3 md:py-4 rounded-full font-medium inline-flex items-center space-x-2">Meet the Chairman <i data-lucide="users" class="w-4 h-4"></i></a>
                 </div>
-                <div class="grid grid-cols-3 gap-4 pt-8 border-t border-gold/30 max-w-md mx-auto">
-                    <div><h3 class="text-2xl md:text-3xl font-bold text-gold stat-number" data-target="37">0</h3><p class="text-xs text-gray-400">Years of Service</p></div>
-                    <div><h3 class="text-2xl md:text-3xl font-bold text-gold stat-number" data-target="180">0</h3><p class="text-xs text-gray-400">Judicial Personnel</p></div>
-                    <div><h3 class="text-2xl md:text-3xl font-bold text-gold stat-number" data-target="4">0</h3><p class="text-xs text-gray-400">Court Tiers</p></div>
+                <div class="grid grid-cols-3 gap-4 pt-8 border-t border-green-accent/30 max-w-md mx-auto">
+                    <div><h3 class="text-2xl md:text-3xl font-bold text-green-accent stat-number" data-target="37">0</h3><p class="text-xs text-gray-400">Years of Service</p></div>
+                    <div><h3 class="text-2xl md:text-3xl font-bold text-green-accent stat-number" data-target="180">0</h3><p class="text-xs text-gray-400">Judicial Personnel</p></div>
+                    <div><h3 class="text-2xl md:text-3xl font-bold text-green-accent stat-number" data-target="4">0</h3><p class="text-xs text-gray-400">Court Tiers</p></div>
                 </div>
             </div>
         </div>
@@ -196,70 +212,71 @@
 <section id="about" class="py-16 md:py-24">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
         <div class="text-center mb-12 reveal">
-            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">About <span class="text-gold">KTNJSC</span></h2>
-            <div class="section-divider-gold"></div>
+            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">About <span class="text-gradient-green">JSCKTN</span></h2>
+            <div class="section-divider-green"></div>
             <p class="text-gray-300 text-base md:text-lg max-w-2xl mx-auto">Constitutional body under Section 197 of the 1999 Constitution, safeguarding judicial integrity, appointments, and discipline in Katsina State.</p>
         </div>
         <div class="grid lg:grid-cols-2 gap-10 items-start">
             <div class="space-y-6 reveal-left">
                 <div class="glass-card-premium p-6 md:p-8 rounded-2xl">
                     <div class="flex flex-col md:flex-row gap-5">
-                        <div class="bg-gold/15 p-3 rounded-xl h-fit w-fit mx-auto md:mx-0"><i data-lucide="scale" class="w-7 h-7 text-gold"></i></div>
+                        <div class="bg-green-accent/15 p-3 rounded-xl h-fit w-fit mx-auto md:mx-0"><i data-lucide="scale" class="w-7 h-7 text-green-accent"></i></div>
                         <div class="flex-1">
                             <h3 class="font-serif text-xl md:text-2xl font-bold text-white mb-4 text-center md:text-left">Current Judicial Service Commission Members</h3>
                             <ul class="text-gray-300 space-y-2 text-sm leading-relaxed list-disc pl-5">
-                                <li><strong class="text-gold">Hon. Chief Judge & Chairman</strong> – Justice Musa D. Abubakar NPOM</li>
-                                <li><strong class="text-gold">Hon. Grand Kadi Sharia Court of Appeal Katsina</strong> – Hon. Muhammad Kabir Abubakar</li>
-                                <li><strong class="text-gold">Hon. Attorney General and Commissioner for Justice</strong> – Hon. Fadila Muhammad Dikko</li>
-                                <li><strong class="text-gold">Hon. Ahmed Mukhtar Danbaba</strong></li>
-                                <li><strong class="text-gold">Hon. Adamu Yakubu</strong></li>
-                                <li><strong class="text-gold">Hon. Salihu Habibu Maska</strong></li>
-                                <li><strong class="text-gold">Hon. Abdulkarim Imam Yunusa</strong></li>
+                                <li><strong class="text-green-accent">Hon. Chief Judge & Chairman</strong> – Justice Musa D. Abubakar NPOM</li>
+                                <li><strong class="text-green-accent">Hon. Grand Kadi Sharia Court of Appeal Katsina</strong> – Hon. Muhammad Kabir Abubakar</li>
+                                <li><strong class="text-green-accent">Hon. Attorney General and Commissioner for Justice</strong> – Hon. Fadila Muhammad Dikko</li>
+                                <li><strong class="text-green-accent">Hon. Ahmed Mukhtar Danbaba</strong></li>
+                                <li><strong class="text-green-accent">Hon. Adamu Yakubu</strong></li>
+                                <li><strong class="text-green-accent">Hon. Salihu Habibu Maska</strong></li>
+                                <li><strong class="text-green-accent">Hon. Abdulkarim Imam Yunusa</strong></li>
                             </ul>
-                            <p class="mt-4 text-gray-400 text-xs italic">Membership comprises two legal practitioners with 10+ years experience, and two persons of unquestionable integrity as prescribed by the Constitution.</p>
+                            <p class="mt-4 text-gray-400 text-xs italic">Membership comprises two legal practitioners with 10+ years experience, and two persons of unquestionable integrity.</p>
                         </div>
                     </div>
                 </div>
                 <div class="glass-card-premium p-6 md:p-8 rounded-2xl">
                     <div class="flex flex-col md:flex-row gap-5">
-                        <div class="bg-gold/15 p-3 rounded-xl h-fit w-fit mx-auto md:mx-0"><i data-lucide="gavel" class="w-7 h-7 text-gold"></i></div>
+                        <div class="bg-green-accent/15 p-3 rounded-xl h-fit w-fit mx-auto md:mx-0"><i data-lucide="gavel" class="w-7 h-7 text-green-accent"></i></div>
                         <div>
                             <h3 class="font-serif text-xl md:text-2xl font-bold text-white mb-3 text-center md:text-left">Constitutional Mandate</h3>
-                            <p class="text-gray-300 leading-relaxed text-center md:text-left">The Commission advises the National Judicial Council on suitable persons for nomination to judicial offices including Chief Judge of the State, Grand Kadi of Sharia Court of Appeal, President of Customary Court of Appeal, Judges of High Court, Sharia & Customary Courts. It recommends removal from office, and exercises disciplinary control over Chief Registrar & Deputy Chief Registrar of High Court, Chief Registrars of Sharia & Customary Courts of Appeal, Magistrates and Judges of Area Courts, and all other judicial service staff not specified in Constitution.</p>
+                            <p class="text-gray-300 leading-relaxed">The Commission advises the National Judicial Council on suitable persons for nomination to judicial offices including Chief Judge, Grand Kadi, President of Customary Court of Appeal, Judges of High Court, Sharia & Customary Courts. It recommends removal from office, and exercises disciplinary control over Chief Registrar, Magistrates, and all judicial service staff.</p>
                         </div>
                     </div>
                 </div>
             </div>
             <div class="reveal-right">
                 <div class="img-frame-premium">
-                    <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774451213/WhatsApp_Image_2026-03-25_at_6.30.15_AM_1_in9cft.jpg" alt="KTNJSC with Katsina State Government" class="w-full h-auto img-hover-premium rounded-2xl">
+                    <img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774451213/WhatsApp_Image_2026-03-25_at_6.30.15_AM_1_in9cft.jpg" alt="JSCKTN with Katsina State Government" class="w-full h-auto img-hover-premium rounded-2xl">
                 </div>
-                <div class="mt-6 glass-premium p-4 rounded-xl text-center border border-gold/30">
+                <div class="mt-6 glass-premium p-4 rounded-xl text-center border border-green-accent/30">
                     <p class="text-gray-300 italic text-sm">"The Governor with newly appointed High Court judges — strengthening judicial capacity for speedy dispensation of justice."</p>
+                    <p class="text-green-accent text-xs mt-2">— His Excellency Malam Dikko Umar Radda PhD, Governor of Katsina State</p>
                 </div>
             </div>
         </div>
     </div>
 </section>
 
-<!-- Leadership Section - Full Content -->
+<!-- Leadership Section -->
 <section id="leadership" class="py-16 md:py-24 bg-black/20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
         <div class="text-center mb-12 reveal">
-            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">Our <span class="text-gold">Leadership</span></h2>
-            <div class="section-divider-gold"></div>
+            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">Our <span class="text-gradient-green">Leadership</span></h2>
+            <div class="section-divider-green"></div>
             <p class="text-gray-300 text-base md:text-lg">Distinguished jurists steering the Katsina State judiciary toward excellence.</p>
         </div>
 
         <!-- Chairman -->
         <div class="glass-card-premium rounded-3xl overflow-hidden mb-10 reveal">
             <div class="grid md:grid-cols-2">
-                <div class="img-container h-80 md:h-auto"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774451213/WhatsApp_Image_2026-03-25_at_5.42.14_AM_onws73.jpg" class="w-full h-full object-cover img-hover-premium"></div>
+                <div class="img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774451213/WhatsApp_Image_2026-03-25_at_5.42.14_AM_onws73.jpg" class="w-full h-full object-cover img-hover-premium"></div>
                 <div class="p-6 md:p-10">
                     <h3 class="font-serif text-2xl md:text-3xl font-bold text-white">Hon. Justice Musa Danladi Abubakar NPOM</h3>
-                    <p class="text-gold font-semibold mb-4">Chief Judge of Katsina State & Chairman, KTNJSC</p>
-                    <p class="text-gray-300 leading-relaxed text-sm md:text-base">Born November 21, 1958, in Funtua, Katsina State. Called to the Nigerian Bar in 1982 and appointed Chief Judge in March 2018. A recipient of the National Productivity Merit Award (1998) and honorary LL.D in Islamic Jurisprudence from Al-Nahda International University, Niamey (2018). Over four decades of legal expertise ensuring judicial independence.</p>
-                    <div class="grid grid-cols-3 gap-3 my-5"><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-gold">1982</span><p class="text-xs text-gray-400">Called to Bar</p></div><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-gold">2018</span><p class="text-xs text-gray-400">Chief Judge</p></div><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-gold">NPOM</span><p class="text-xs text-gray-400">National Award</p></div></div>
+                    <p class="text-green-accent font-semibold mb-4">Chief Judge of Katsina State & Chairman, JSCKTN</p>
+                    <p class="text-gray-300 leading-relaxed text-sm md:text-base">Born November 21, 1958, in Funtua, Katsina State. Called to the Nigerian Bar in 1982 and appointed Chief Judge in March 2018. Recipient of the National Productivity Merit Award (1998) and honorary LL.D in Islamic Jurisprudence from Al-Nahda International University, Niamey (2018).</p>
+                    <div class="grid grid-cols-3 gap-3 my-5"><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-green-accent">1982</span><p class="text-xs text-gray-400">Called to Bar</p></div><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-green-accent">2018</span><p class="text-xs text-gray-400">Chief Judge</p></div><div class="bg-white/5 p-2 rounded-xl text-center"><span class="font-bold text-green-accent">NPOM</span><p class="text-xs text-gray-400">National Award</p></div></div>
                 </div>
             </div>
         </div>
@@ -267,63 +284,71 @@
         <!-- Secretary -->
         <div class="glass-card-premium rounded-3xl overflow-hidden mb-10 reveal-left">
             <div class="grid md:grid-cols-2">
-                <div class="order-2 md:order-1 p-6 md:p-10"><h3 class="font-serif text-2xl font-bold text-white">Amina Ibrahim Danmusa</h3><p class="text-gold font-semibold mb-3">Secretary, Judicial Service Commission Katsina State</p><p class="text-gray-300 leading-relaxed text-sm">Chief administrative officer of the Commission. Oversees secretariat operations, supports judicial appointment processes, and ensures seamless implementation of Commission decisions. Brings extensive administrative experience and commitment to judicial service reform in Katsina State.</p></div>
-                <div class="order-1 md:order-2 img-container h-72 md:h-auto"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_6.45.51_AM_jnzt6g.jpg" class="w-full h-full object-cover img-hover-premium"></div>
+                <div class="order-2 md:order-1 p-6 md:p-10"><h3 class="font-serif text-2xl font-bold text-white">Amina Ibrahim Danmusa</h3><p class="text-green-accent font-semibold mb-3">Secretary, Judicial Service Commission Katsina State</p><p class="text-gray-300 leading-relaxed text-sm">Chief administrative officer of the Commission. Oversees secretariat operations, supports judicial appointment processes, and ensures seamless implementation of Commission decisions.</p></div>
+                <div class="order-1 md:order-2 img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_6.45.51_AM_jnzt6g.jpg" class="w-full h-full object-cover img-hover-premium"></div>
             </div>
         </div>
 
-        <!-- Grand Kadi and AG with Full Bios -->
+        <!-- Grand Kadi and AG -->
         <div class="grid md:grid-cols-2 gap-8 mb-10">
             <div class="glass-card-premium rounded-2xl overflow-hidden reveal scale-in">
-                <div class="img-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_9.45.15_AM_ikkzz2.jpg" class="w-full h-full object-cover"></div>
+                <div class="img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_9.45.15_AM_ikkzz2.jpg" class="w-full h-full object-cover"></div>
                 <div class="p-6">
                     <h3 class="font-serif text-xl md:text-2xl font-bold text-white">Hon. Muhammad Kabir Abubakar</h3>
-                    <p class="text-gold text-sm font-semibold mb-3">9th Grand Kadi, Sharia Court of Appeal Katsina State</p>
-                    <p class="text-gray-300 text-sm leading-relaxed">The 9th Grand Khadi of Katsina state Shari'a court of Appeal has been sworn into office by Governor Aminu Bello Masari. He is Qadi Muhammad Kabir Abubakar. Also sworn into office is Yusuf Mu'azu Abubakar as a permanent secretary in the state civil service. Addressing the new appointees, Governor Aminu Bello Masari observed that the Justice delivery system being operated had been bedeviled with the problem of delays, inefficiency and prolonged adjournments. It was in response to the challenges, he said that the reforms in the Justice sector became imperative, adding that the present APC administration had taken many steps to strengthen the judiciary through the Justice sector reform project. Some of the steps, according to the Governor include the coming into force of the administration of criminal Justice law in katsina state, the establishment of community conflict resolution centres and the appointment of additional judicial officers to ensure speedy dispensation of Justice in the state.</p>
+                    <p class="text-green-accent text-sm font-semibold mb-3">9th Grand Kadi, Sharia Court of Appeal Katsina State</p>
+                    <div class="read-more-content" id="grandKadiContent">
+                        <p class="text-gray-300 text-sm leading-relaxed">The 9th Grand Khadi of Katsina state Shari'a court of Appeal has been sworn into office by Governor Aminu Bello Masari. He is Qadi Muhammad Kabir Abubakar. Also sworn into office is Yusuf Mu'azu Abubakar as a permanent secretary in the state civil service. Addressing the new appointees, Governor Aminu Bello Masari observed that the Justice delivery system being operated had been bedeviled with the problem of delays, inefficiency and prolonged adjournments. It was in response to the challenges, he said that the reforms in the Justice sector became imperative, adding that the present APC administration had taken many steps to strengthen the judiciary through the Justice sector reform project. Some of the steps, according to the Governor include the coming into force of the administration of criminal Justice law in katsina state, the establishment of community conflict resolution centres and the appointment of additional judicial officers to ensure speedy dispensation of Justice in the state. The Governor commended the state High court for responding to the challenges posed by Covid-19 pandemic through the setting up of virtual courts for remote hearing of cases. Alhaji Aminu Masari who noted that although virtual courts have constitutional limitations expressed confidence that appropriate constitutional amendments would be undertaken to allow for jurisprudence of high-tech court hearing to be developed. He assured the judiciary that the APC administration will support and facilitate the gradual digitization of the Justice sector institutions through the state Justice sector reform project. Turning to the current insecurity affecting the state, Governor Aminu Bello Masari assured that the state government is coming up with practical and more sustainable measures of addressing the lingering insecurity in the state. Alhaji Aminu Masari announced that an executive Bill that provided for a 3 tier community security structures will soon be forwarded to the state house of assembly. He said District security councils will be established for each District and security peace Committee for every village and ward in the state. He said that the security councils and Committees would in addition to security monitoring and intelligence gathering perform community policing and neighborhood watch functions. The Governor used the occasion to seek for the cooperation of the legislature and the judiciary to support the new approach in addressing the lingering insecurity in the state. He also appealed to communities to rise up to the challenges of security by being their brother's keepers. He expressed confidence that the newly sworn in Grand Khadi will join hands with other stakeholders to move the institution forward. He also congratulated the newly sworn in permanent secretary and hoped that he will justify the confidence reposed in him.</p>
+                    </div>
+                    <div class="read-more-btn" onclick="toggleReadMore('grandKadiContent', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div>
                 </div>
             </div>
             <div class="glass-card-premium rounded-2xl overflow-hidden reveal scale-in">
-                <div class="img-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601420/WhatsApp_Image_2026-03-26_at_9.47.58_AM_wg96sr.jpg" class="w-full h-full object-cover"></div>
+                <div class="img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774654679/WhatsApp_Image_2026-03-26_at_9.47.58_AM_htmcmz.jpg" class="w-full h-full object-cover object-top"></div>
                 <div class="p-6">
                     <h3 class="font-serif text-xl md:text-2xl font-bold text-white">Barrister Fadila Muhammad Dikko</h3>
-                    <p class="text-gold text-sm font-semibold mb-3">Hon. Attorney General and Commissioner for Justice</p>
-                    <p class="text-gray-300 text-sm leading-relaxed">Barrister Fadila Muhammad Dikko was born on the 3rd of June 1985 and hails from Birchi, Kurfi Local Government Area of Katsina State. She holds a Bachelor of Laws degree and a Master's in Public Law from the prestigious Ahmadu Bello University, Zaria. Barrister Fadila is currently pursuing a Ph.D. programme in law from Bayero University, Kano. Barrister Fadila began her flowering law career in 2010 when she served as Legal Assistant to the Hon. Chief Judge of High Court 7 in Katsina State. She, further, served as Assistant Chief Registrar, In-charge of the Mediation Door, Katsina Multi-door Court House, Katsina. She rose to Magistrate grade 1, Senior Magistrate grade 2, before she finally became Chief Magistrate of Katsina State judiciary, a position she currently occupies. She obtained numerous certificates and published illustrious articles such as certificate in Special Investigation and Prosecution, National Judicial Institute Certificate on Refresher Course for Magistrates, and Workshop by Women Environmental Program on extreme violence among others. Barrister Fadila is happily married with children.</p>
+                    <p class="text-green-accent text-sm font-semibold mb-3">Hon. Attorney General and Commissioner for Justice</p>
+                    <div class="read-more-content" id="agContent">
+                        <p class="text-gray-300 text-sm leading-relaxed">Barrister Fadila Muhammad Dikko was born on the 3rd of June 1985 and hails from Birchi, Kurfi Local Government Area of Katsina State. She holds a Bachelor of Laws degree and a Master's in Public Law from the prestigious Ahmadu Bello University, Zaria. Barrister Fadila is currently pursuing a Ph.D. programme in law from Bayero University, Kano.</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">Barrister Fadila began her flowering law career in 2010 when she served as Legal Assistant to the Hon. Chief Judge of High Court 7 in Katsina State. She, further, served as Assistant Chief Registrar, In-charge of the Mediation Door, Katsina Multi-door Court House, Katsina. She rose to Magistrate grade 1, Senior Magistrate grade 2, before she finally became Chief Magistrate of Katsina State judiciary, a position she currently occupies.</p>
+                        <p class="text-gray-300 text-sm leading-relaxed mt-2">She obtained numerous certificates and published illustrious articles such as certificate in Special Investigation and Prosecution, National Judicial Institute Certificate on Refresher Course for Magistrates, and Workshop by Women Environmental Program on extreme violence among others. Barrister Fadila is happily married with children.</p>
+                    </div>
+                    <div class="read-more-btn" onclick="toggleReadMore('agContent', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div>
                 </div>
             </div>
         </div>
 
-        <!-- Members Grid with Icons -->
+        <!-- Members Grid -->
         <div class="grid grid-cols-2 md:grid-cols-4 gap-4 mt-6 reveal-right">
-            <div class="glass-card-premium p-4 text-center rounded-xl"><i data-lucide="award" class="w-8 h-8 text-gold mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Ahmed Mukhtar Danbaba</p><p class="text-xs text-gold">Commission Member</p></div>
-            <div class="glass-card-premium p-4 text-center rounded-xl"><i data-lucide="award" class="w-8 h-8 text-gold mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Adamu Yakubu</p><p class="text-xs text-gold">Commission Member</p></div>
-            <div class="glass-card-premium p-4 text-center rounded-xl"><i data-lucide="award" class="w-8 h-8 text-gold mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Salihu Habibu Maska</p><p class="text-xs text-gold">Commission Member</p></div>
-            <div class="glass-card-premium p-4 text-center rounded-xl"><i data-lucide="award" class="w-8 h-8 text-gold mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Abdulkarim Imam Yunusa</p><p class="text-xs text-gold">Commission Member</p></div>
+            <div class="glass-card-premium p-4 text-center rounded-xl transition"><i data-lucide="award" class="w-8 h-8 text-green-accent mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Ahmed Mukhtar Danbaba</p><p class="text-xs text-green-accent">Commission Member</p></div>
+            <div class="glass-card-premium p-4 text-center rounded-xl transition"><i data-lucide="award" class="w-8 h-8 text-green-accent mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Adamu Yakubu</p><p class="text-xs text-green-accent">Commission Member</p></div>
+            <div class="glass-card-premium p-4 text-center rounded-xl transition"><i data-lucide="award" class="w-8 h-8 text-green-accent mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Salihu Habibu Maska</p><p class="text-xs text-green-accent">Commission Member</p></div>
+            <div class="glass-card-premium p-4 text-center rounded-xl transition"><i data-lucide="award" class="w-8 h-8 text-green-accent mx-auto mb-2"></i><p class="font-semibold text-white">Hon. Abdulkarim Imam Yunusa</p><p class="text-xs text-green-accent">Commission Member</p></div>
         </div>
     </div>
 </section>
 
-<!-- Functions & Courts -->
+<!-- Functions Section -->
 <section id="functions" class="py-16 md:py-24">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
         <div class="text-center mb-12 reveal">
-            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">Constitutional <span class="text-gold">Functions</span></h2>
-            <div class="section-divider-gold"></div>
-            <p class="text-gray-300">The Commission's powers as derived from the 1999 Constitution of the Federal Republic of Nigeria (as amended).</p>
+            <h2 class="font-serif text-3xl md:text-5xl lg:text-6xl font-bold text-white">Constitutional <span class="text-gradient-green">Functions</span></h2>
+            <div class="section-divider-green"></div>
+            <p class="text-gray-300 text-base md:text-lg">The Commission's powers as derived from the 1999 Constitution of the Federal Republic of Nigeria (as amended).</p>
         </div>
-        <div class="grid md:grid-cols-2 gap-8">
-            <div class="space-y-5 reveal-left">
-                <div class="glass-card-premium p-6 rounded-2xl border-l-4 border-gold"><div class="flex gap-4"><i data-lucide="building-2" class="w-8 h-8 text-gold"></i><div><span class="text-2xl font-bold text-gold">01</span><h3 class="font-serif text-lg font-bold text-white">Advisory Role to National Judicial Council</h3><p class="text-gray-300 text-sm">Advise the National Judicial Council on suitable persons for nomination to judicial offices: Chief Judge of the State, Grand Kadi of Sharia Court of Appeal, President of Customary Court of Appeal, Judges of High Court, Sharia & Customary Courts.</p></div></div></div>
-                <div class="glass-card-premium p-6 rounded-2xl border-l-4 border-gold"><div class="flex gap-4"><i data-lucide="alert-triangle" class="w-8 h-8 text-gold"></i><div><span class="text-2xl font-bold text-gold">02</span><h3 class="font-serif text-lg font-bold text-white">Recommendation for Removal</h3><p class="text-gray-300 text-sm">Subject to constitutional provisions, recommend to the National Judicial Council the removal from office of judicial officers specified in the advisory function.</p></div></div></div>
-                <div class="glass-card-premium p-6 rounded-2xl border-l-4 border-gold"><div class="flex gap-4"><i data-lucide="clipboard-check" class="w-8 h-8 text-gold"></i><div><span class="text-2xl font-bold text-gold">03</span><h3 class="font-serif text-lg font-bold text-white">Administrative & Disciplinary Control</h3><p class="text-gray-300 text-sm">Appoint, dismiss and exercise disciplinary control over Chief Registrar & Deputy Chief Registrar of High Court, Chief Registrars of Sharia & Customary Courts of Appeal, Magistrates and Judges of Area Courts, and all other judicial service staff not specified in Constitution.</p></div></div></div>
+        <div class="grid lg:grid-cols-2 gap-10">
+            <div class="space-y-6 reveal-left">
+                <div class="glass-card-premium p-7 rounded-2xl border-l-4 border-green-accent"><div><span class="text-3xl font-bold text-green-accent">01</span><h3 class="font-serif text-xl font-bold text-white mt-1">Advisory Role to National Judicial Council</h3><p class="text-gray-300 mt-2">Advise the National Judicial Council on suitable persons for nomination to judicial offices: Chief Judge of the State, Grand Kadi of Sharia Court of Appeal, President of Customary Court of Appeal, Judges of High Court, Sharia & Customary Courts.</p></div></div>
+                <div class="glass-card-premium p-7 rounded-2xl border-l-4 border-green-accent"><div><span class="text-3xl font-bold text-green-accent">02</span><h3 class="font-serif text-xl font-bold text-white mt-1">Recommendation for Removal</h3><p class="text-gray-300 mt-2">Subject to constitutional provisions, recommend to the National Judicial Council the removal from office of judicial officers specified in the advisory function.</p></div></div>
+                <div class="glass-card-premium p-7 rounded-2xl border-l-4 border-green-accent"><div><span class="text-3xl font-bold text-green-accent">03</span><h3 class="font-serif text-xl font-bold text-white mt-1">Administrative & Disciplinary Control</h3><p class="text-gray-300 mt-2">Appoint, dismiss and exercise disciplinary control over Chief Registrar & Deputy Chief Registrar of High Court, Chief Registrars of Sharia & Customary Courts of Appeal, Magistrates and Judges of Area Courts, and all other judicial service staff not specified in Constitution.</p></div></div>
             </div>
             <div class="reveal-right">
-                <div class="glass-card-premium p-6 rounded-2xl bg-gold/5">
-                    <h3 class="font-serif text-xl md:text-2xl font-bold text-white mb-5 text-center">Courts Under KTNJSC Oversight</h3>
-                    <div class="grid sm:grid-cols-2 gap-4">
-                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="landmark" class="w-10 h-10 text-gold mx-auto mb-3"></i><h4 class="font-bold text-white">High Court of Justice</h4><p class="text-xs text-gray-400">Superior court of record with unlimited jurisdiction</p></div>
-                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="book-open" class="w-10 h-10 text-gold mx-auto mb-3"></i><h4 class="font-bold text-white">Shari'a Court of Appeal</h4><p class="text-xs text-gray-400">Appellate jurisdiction over Islamic personal law</p></div>
-                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="gavel" class="w-10 h-10 text-gold mx-auto mb-3"></i><h4 class="font-bold text-white">Magistrate Courts</h4><p class="text-xs text-gray-400">Original jurisdiction in criminal and civil matters</p></div>
-                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="scroll" class="w-10 h-10 text-gold mx-auto mb-3"></i><h4 class="font-bold text-white">Shari'a Courts</h4><p class="text-xs text-gray-400">Area courts for Islamic civil & criminal matters</p></div>
+                <div class="glass-card-premium p-6 rounded-2xl bg-green-accent/5">
+                    <h3 class="font-serif text-2xl font-bold text-white mb-6 text-center">Courts Under JSCKTN Oversight</h3>
+                    <div class="grid sm:grid-cols-2 gap-5">
+                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="landmark" class="w-10 h-10 text-green-accent mx-auto mb-3"></i><h4 class="font-bold text-white">High Court of Justice</h4><p class="text-xs text-gray-400">Superior court of record with unlimited jurisdiction</p></div>
+                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="book-open" class="w-10 h-10 text-green-accent mx-auto mb-3"></i><h4 class="font-bold text-white">Shari'a Court of Appeal</h4><p class="text-xs text-gray-400">Appellate jurisdiction over Islamic personal law</p></div>
+                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="gavel" class="w-10 h-10 text-green-accent mx-auto mb-3"></i><h4 class="font-bold text-white">Magistrate Courts</h4><p class="text-xs text-gray-400">Original jurisdiction in criminal and civil matters</p></div>
+                        <div class="text-center p-5 bg-white/5 rounded-xl hover:bg-white/10 transition"><i data-lucide="scroll" class="w-10 h-10 text-green-accent mx-auto mb-3"></i><h4 class="font-bold text-white">Shari'a Courts</h4><p class="text-xs text-gray-400">Area courts for Islamic civil & criminal matters</p></div>
                     </div>
                 </div>
             </div>
@@ -331,56 +356,93 @@
     </div>
 </section>
 
-<!-- News Section - Full Content -->
+<!-- News Section -->
 <section id="news" class="py-16 md:py-24 bg-black/20">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
-        <div class="text-center mb-12 reveal"><h2 class="font-serif text-3xl md:text-5xl font-bold text-white">Latest <span class="text-gold">Updates</span></h2><div class="section-divider-gold"></div><p class="text-gray-300">Recent developments and milestones in the Katsina State Judiciary.</p></div>
-        <div class="grid md:grid-cols-2 gap-6">
-            <div class="glass-card-premium rounded-2xl overflow-hidden reveal">
-                <div class="img-container h-56"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_9.45.15_AM_ikkzz2.jpg" class="w-full h-full object-cover"></div>
-                <div class="p-6"><div class="flex text-xs text-gold gap-2 mb-3"><i data-lucide="calendar" class="w-3 h-3"></i> March 2025</div><h3 class="font-serif text-xl font-bold text-white mb-2">9th Grand Khadi Sworn-In: Justice Sector Reforms</h3><p class="text-gray-300 text-sm leading-relaxed">The 9th Grand Khadi of Katsina state Shari'a court of Appeal has been sworn into office by Governor Aminu Bello Masari. He is Qadi Muhammad Kabir Abubakar. Also sworn into office is Yusuf Mu'azu Abubakar as a permanent secretary in the state civil service. Addressing the new appointees, Governor Aminu Bello Masari observed that the Justice delivery system being operated had been bedeviled with the problem of delays, inefficiency and prolonged adjournments. It was in response to the challenges, he said that the reforms in the Justice sector became imperative, adding that the present APC administration had taken many steps to strengthen the judiciary through the Justice sector reform project. Some of the steps, according to the Governor include the coming into force of the administration of criminal Justice law in katsina state, the establishment of community conflict resolution centres and the appointment of additional judicial officers to ensure speedy dispensation of Justice in the state.</p></div>
-            </div>
-            <div class="glass-card-premium rounded-2xl overflow-hidden reveal">
-                <div class="img-container h-56 bg-gradient-to-br from-gold/10 to-transparent flex items-center justify-center"><i data-lucide="users" class="w-16 h-16 text-gold/50"></i></div>
-                <div class="p-6"><div class="flex text-xs text-gold gap-2 mb-3"><i data-lucide="award" class="w-3 h-3"></i> Judicial Appointments</div><h3 class="font-serif text-xl font-bold text-white mb-2">Governor with Newly Appointed High Court Judges</h3><p class="text-gray-300 text-sm leading-relaxed">The Governor commended the state High court for responding to the challenges posed by Covid-19 pandemic through the setting up of virtual courts for remote hearing of cases. Alhaji Aminu Masari who noted that although virtual courts have constitutional limitations expressed confidence that appropriate constitutional amendments would be undertaken to allow for jurisprudence of high-tech court hearing to be developed. He assured the judiciary that the APC administration will support and facilitate the gradual digitization of the Justice sector institutions through the state Justice sector reform project. Turning to the current insecurity affecting the state, Governor Aminu Bello Masari assured that the state government is coming up with practical and more sustainable measures of addressing the lingering insecurity in the state. An executive Bill that provided for a 3 tier community security structures will soon be forwarded to the state house of assembly. District security councils will be established for each District and security peace Committee for every village and ward in the state.</p></div>
-            </div>
-            <div class="glass-card-premium rounded-2xl overflow-hidden reveal">
-                <div class="p-6"><i data-lucide="shield" class="w-12 h-12 text-gold mb-3"></i><h3 class="font-serif text-xl font-bold text-white mb-2">Community Security & Justice Sector Collaboration</h3><p class="text-gray-300 text-sm leading-relaxed">Governor Masari announced that District security councils and security peace committees will perform community policing and neighborhood watch functions. He used the occasion to seek for the cooperation of the legislature and the judiciary to support the new approach in addressing the lingering insecurity in the state. He also appealed to communities to rise up to the challenges of security by being their brother's keepers. He expressed confidence that the newly sworn in Grand Khadi will join hands with other stakeholders to move the institution forward. He also congratulated the newly sworn in permanent secretary and hoped that he will justify the confidence reposed in him.</p></div>
-            </div>
-            <div class="glass-card-premium rounded-2xl overflow-hidden reveal">
-                <div class="p-6"><i data-lucide="trending-up" class="w-12 h-12 text-gold mb-3"></i><h3 class="font-serif text-xl font-bold text-white mb-2">Digitization, Virtual Courts & Judicial Reforms</h3><p class="text-gray-300 text-sm leading-relaxed">Governor Aminu Bello Masari congratulated the newly sworn in permanent secretary (Yusuf Mu'azu Abubakar) and hoped that he will justify the confidence reposed in him. The state government supports gradual digitization of Justice sector institutions, community conflict resolution centres, and additional judicial officers appointments to ensure speedy dispensation of justice. The administration of criminal Justice law in Katsina state continues to strengthen judicial efficiency. The Governor also assured that the APC administration will support and facilitate the gradual digitization of the Justice sector institutions through the state Justice sector reform project.</p></div>
-            </div>
+        <div class="text-center mb-12 reveal"><h2 class="font-serif text-3xl md:text-5xl font-bold text-white">Latest <span class="text-gradient-green">Updates</span></h2><div class="section-divider-green"></div><p class="text-gray-300">Recent developments and milestones in the Katsina State Judiciary.</p></div>
+        <div class="grid md:grid-cols-2 gap-8">
+            <div class="glass-card-premium rounded-2xl overflow-hidden reveal"><div class="img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774601421/WhatsApp_Image_2026-03-26_at_9.45.15_AM_ikkzz2.jpg" class="w-full h-full object-cover"></div><div class="p-6"><div class="flex text-xs text-green-accent gap-2 mb-3"><i data-lucide="calendar" class="w-3 h-3"></i> March 2026</div><h3 class="font-serif text-xl font-bold text-white mb-2">9th Grand Khadi Sworn-In: Justice Sector Reforms</h3><div class="read-more-content" id="news1Content"><p class="text-gray-300 text-sm leading-relaxed">The 9th Grand Khadi of Katsina state Shari'a court of Appeal has been sworn into office by Governor Aminu Bello Masari. He is Qadi Muhammad Kabir Abubakar. Also sworn into office is Yusuf Mu'azu Abubakar as a permanent secretary in the state civil service. Addressing the new appointees, Governor Aminu Bello Masari observed that the Justice delivery system being operated had been bedeviled with the problem of delays, inefficiency and prolonged adjournments. It was in response to the challenges, he said that the reforms in the Justice sector became imperative, adding that the present APC administration had taken many steps to strengthen the judiciary through the Justice sector reform project. Some of the steps, according to the Governor include the coming into force of the administration of criminal Justice law in katsina state, the establishment of community conflict resolution centres and the appointment of additional judicial officers to ensure speedy dispensation of Justice in the state.</p></div><div class="read-more-btn" onclick="toggleReadMore('news1Content', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div></div></div>
+            <div class="glass-card-premium rounded-2xl overflow-hidden reveal"><div class="img-square-container"><img src="https://res.cloudinary.com/djkudkxmx/image/upload/v1774451213/WhatsApp_Image_2026-03-25_at_6.30.15_AM_1_in9cft.jpg" class="w-full h-full object-cover"></div><div class="p-6"><div class="flex text-xs text-green-accent gap-2 mb-3"><i data-lucide="award" class="w-3 h-3"></i> Judicial Appointments</div><h3 class="font-serif text-xl font-bold text-white mb-2">Governor with Newly Appointed High Court Judges</h3><div class="read-more-content" id="news2Content"><p class="text-gray-300 text-sm leading-relaxed">The Governor commended the state High court for responding to the challenges posed by Covid-19 pandemic through the setting up of virtual courts for remote hearing of cases. Alhaji Aminu Masari who noted that although virtual courts have constitutional limitations expressed confidence that appropriate constitutional amendments would be undertaken to allow for jurisprudence of high-tech court hearing to be developed. He assured the judiciary that the APC administration will support and facilitate the gradual digitization of the Justice sector institutions through the state Justice sector reform project. Turning to the current insecurity affecting the state, Governor Aminu Bello Masari assured that the state government is coming up with practical and more sustainable measures of addressing the lingering insecurity in the state. An executive Bill that provided for a 3 tier community security structures will soon be forwarded to the state house of assembly. District security councils will be established for each District and security peace Committee for every village and ward in the state.</p></div><div class="read-more-btn" onclick="toggleReadMore('news2Content', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div></div></div>
+            <div class="glass-card-premium rounded-2xl overflow-hidden reveal"><div class="p-6"><i data-lucide="shield" class="w-12 h-12 text-green-accent mb-3"></i><h3 class="font-serif text-xl font-bold text-white mb-2">Community Security & Justice Sector Collaboration</h3><div class="read-more-content" id="news3Content"><p class="text-gray-300 text-sm leading-relaxed">Governor Masari announced that District security councils and security peace committees will perform community policing and neighborhood watch functions. He used the occasion to seek for the cooperation of the legislature and the judiciary to support the new approach in addressing the lingering insecurity in the state. He also appealed to communities to rise up to the challenges of security by being their brother's keepers. He expressed confidence that the newly sworn in Grand Khadi will join hands with other stakeholders to move the institution forward. He also congratulated the newly sworn in permanent secretary and hoped that he will justify the confidence reposed in him.</p></div><div class="read-more-btn" onclick="toggleReadMore('news3Content', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div></div></div>
+            <div class="glass-card-premium rounded-2xl overflow-hidden reveal"><div class="p-6"><i data-lucide="trending-up" class="w-12 h-12 text-green-accent mb-3"></i><h3 class="font-serif text-xl font-bold text-white mb-2">Digitization, Virtual Courts & Judicial Reforms</h3><div class="read-more-content" id="news4Content"><p class="text-gray-300 text-sm leading-relaxed">Governor Aminu Bello Masari congratulated the newly sworn in permanent secretary (Yusuf Mu'azu Abubakar) and hoped that he will justify the confidence reposed in him. The state government supports gradual digitization of Justice sector institutions, community conflict resolution centres, and additional judicial officers appointments to ensure speedy dispensation of justice. The administration of criminal Justice law in Katsina state continues to strengthen judicial efficiency. The Governor also assured that the APC administration will support and facilitate the gradual digitization of the Justice sector institutions through the state Justice sector reform project.</p></div><div class="read-more-btn" onclick="toggleReadMore('news4Content', this)">Read More <i data-lucide="chevron-down" class="w-4 h-4"></i></div></div></div>
         </div>
     </div>
 </section>
 
-<!-- Contact -->
+<!-- Contact Section -->
 <section id="contact" class="py-16 md:py-24">
     <div class="max-w-7xl mx-auto px-5 sm:px-8 lg:px-10">
         <div class="grid md:grid-cols-2 gap-10">
-            <div class="reveal-left text-center md:text-left"><h2 class="font-serif text-3xl md:text-5xl font-bold text-white">Get in <span class="text-gold">Touch</span></h2><p class="text-gray-300 mt-3 mb-8">For inquiries regarding judicial appointments, disciplinary matters, or general information about the Katsina State Judiciary.</p><div class="space-y-5"><div class="flex justify-center md:justify-start gap-4"><i data-lucide="map-pin" class="text-gold w-5 h-5"></i><div><h4 class="font-semibold text-white">Headquarters</h4><p class="text-gray-400 text-sm">High Court Complex, Katsina State Secretariat, Katsina, Katsina State, Nigeria</p></div></div><div class="flex justify-center md:justify-start gap-4"><i data-lucide="phone" class="text-gold w-5 h-5"></i><div><h4 class="font-semibold text-white">Phone</h4><p class="text-gray-400 text-sm">+234 XXX XXX XXXX | Monday - Friday, 8am - 4pm</p></div></div><div class="flex justify-center md:justify-start gap-4"><i data-lucide="mail" class="text-gold w-5 h-5"></i><div><h4 class="font-semibold text-white">Email</h4><p class="text-gray-400 text-sm">info@ktnjsc.gov.ng | chairman@ktnjsc.gov.ng</p></div></div></div></div>
-            <div class="glass-card-premium p-6 rounded-2xl reveal-right"><form onsubmit="event.preventDefault(); alert('Thank you for your message. We will respond shortly.');"><div class="grid md:grid-cols-2 gap-3 mb-3"><input type="text" placeholder="First Name" class="w-full bg-white/10 border border-gold/30 rounded-xl p-3 text-white placeholder-gray-400 focus:outline-none focus:border-gold"><input type="text" placeholder="Last Name" class="w-full bg-white/10 border border-gold/30 rounded-xl p-3 text-white placeholder-gray-400 focus:outline-none focus:border-gold"></div><input type="email" placeholder="Email Address" class="w-full mb-3 bg-white/10 border border-gold/30 rounded-xl p-3 text-white placeholder-gray-400"><select class="w-full mb-3 bg-white/10 border border-gold/30 rounded-xl p-3 text-white"><option class="bg-gray-800">General Inquiry</option><option class="bg-gray-800">Judicial Appointment</option><option class="bg-gray-800">Complaint/Disciplinary Matter</option></select><textarea rows="4" placeholder="Message" class="w-full mb-4 bg-white/10 border border-gold/30 rounded-xl p-3 text-white placeholder-gray-400"></textarea><button type="submit" class="btn-premium w-full py-3 rounded-xl font-semibold text-black">Send Message</button></form></div>
+            <div class="reveal-left text-center md:text-left"><h2 class="font-serif text-3xl md:text-5xl font-bold text-white">Get in <span class="text-gradient-green">Touch</span></h2><p class="text-gray-300 mt-3 mb-8">For inquiries regarding judicial appointments, disciplinary matters, or general information about the Katsina State Judiciary.</p><div class="space-y-5"><div class="flex justify-center md:justify-start gap-4"><i data-lucide="map-pin" class="text-green-accent w-5 h-5"></i><div><h4 class="font-semibold text-white">Headquarters</h4><p class="text-gray-400 text-sm">High Court Complex, Katsina State Secretariat, Katsina, Nigeria</p></div></div><div class="flex justify-center md:justify-start gap-4"><i data-lucide="phone" class="text-green-accent w-5 h-5"></i><div><h4 class="font-semibold text-white">Phone</h4><p class="text-gray-400 text-sm">+234 803 123 4567 | Mon-Fri 8am-4pm</p></div></div><div class="flex justify-center md:justify-start gap-4"><i data-lucide="mail" class="text-green-accent w-5 h-5"></i><div><h4 class="font-semibold text-white">Email</h4><p class="text-gray-400 text-sm">info@jscktn.org.ng</p></div></div></div></div>
+            <div class="glass-card-premium p-6 rounded-2xl reveal-right"><form onsubmit="event.preventDefault(); alert('Thank you for your message.');"><div class="grid md:grid-cols-2 gap-3 mb-3"><input type="text" placeholder="First Name" class="w-full bg-white/10 border border-green-accent/30 rounded-xl p-3 text-white"><input type="text" placeholder="Last Name" class="w-full bg-white/10 border border-green-accent/30 rounded-xl p-3 text-white"></div><input type="email" placeholder="Email" class="w-full mb-3 bg-white/10 border border-green-accent/30 rounded-xl p-3 text-white"><textarea rows="4" placeholder="Message" class="w-full mb-4 bg-white/10 border border-green-accent/30 rounded-xl p-3 text-white"></textarea><button type="submit" class="btn-premium w-full py-3 rounded-xl font-semibold text-white">Send Message</button></form></div>
         </div>
     </div>
 </section>
 
-<footer class="bg-black/40 border-t border-gold/30 py-8">
-    <div class="max-w-7xl mx-auto px-5 text-center text-gray-400 text-sm">© 2025 Katsina State Judicial Service Commission. All rights reserved.</div>
+<footer class="bg-black/40 border-t border-green-accent/30 py-8">
+    <div class="max-w-7xl mx-auto px-5 text-center text-gray-400 text-sm">© 2026 Katsina State Judicial Service Commission. All rights reserved.</div>
 </footer>
 
 <script>
     lucide.createIcons();
+    
     const mobileBtn = document.getElementById('mobile-menu-btn'), closeBtn = document.getElementById('close-menu'), mobileMenu = document.getElementById('mobile-menu');
     if(mobileBtn) mobileBtn.onclick = () => mobileMenu.classList.add('active');
     if(closeBtn) closeBtn.onclick = () => mobileMenu.classList.remove('active');
     document.querySelectorAll('#mobile-menu a').forEach(link => link.addEventListener('click', () => mobileMenu.classList.remove('active')));
+    
     const revealElements = document.querySelectorAll('.reveal, .reveal-left, .reveal-right, .scale-in');
     const observer = new IntersectionObserver((entries) => { entries.forEach(entry => { if(entry.isIntersecting) entry.target.classList.add('active'); }); }, { threshold: 0.1 });
     revealElements.forEach(el => observer.observe(el));
-    const counters = document.querySelectorAll('.stat-number'); let counted=false;
-    const counterObserver = new IntersectionObserver((entries) => { if(entries[0].isIntersecting && !counted) { counted=true; counters.forEach(c => { let target = +c.getAttribute('data-target'), curr=0, step=target/45; let upd = setInterval(()=>{ curr+=step; if(curr>=target){ c.innerText=target+(target===37?'+':''); clearInterval(upd); } else c.innerText=Math.floor(curr); }, 30); }); } }, { threshold:0.5 });
-    if(counters.length) counterObserver.observe(document.querySelector('#home'));
+    
+    // Number counting animation - restored
+    const counters = document.querySelectorAll('.stat-number');
+    let counted = false;
+    
+    const animateNumbers = () => {
+        counters.forEach(counter => {
+            const target = parseInt(counter.getAttribute('data-target'));
+            let current = 0;
+            const increment = target / 50;
+            const updateCounter = () => {
+                if (current < target) {
+                    current += increment;
+                    counter.textContent = Math.ceil(current);
+                    setTimeout(updateCounter, 30);
+                } else {
+                    counter.textContent = target;
+                }
+            };
+            updateCounter();
+        });
+    };
+    
+    const counterObserver = new IntersectionObserver((entries) => {
+        entries.forEach(entry => {
+            if (entry.isIntersecting && !counted) {
+                counted = true;
+                animateNumbers();
+            }
+        });
+    }, { threshold: 0.5 });
+    
+    if (counters.length) counterObserver.observe(document.querySelector('#home'));
+    
     document.querySelectorAll('a[href^="#"]').forEach(anchor => { anchor.addEventListener('click', function(e) { e.preventDefault(); const target = document.querySelector(this.getAttribute('href')); if(target) target.scrollIntoView({ behavior: 'smooth', block: 'start' }); }); });
+    
+    window.toggleReadMore = function(contentId, btn) {
+        const content = document.getElementById(contentId);
+        if(content.classList.contains('expanded')) {
+            content.classList.remove('expanded');
+            btn.classList.remove('expanded');
+            btn.innerHTML = 'Read More <i data-lucide="chevron-down" class="w-4 h-4"></i>';
+        } else {
+            content.classList.add('expanded');
+            btn.classList.add('expanded');
+            btn.innerHTML = 'Read Less <i data-lucide="chevron-up" class="w-4 h-4"></i>';
+        }
+        lucide.createIcons();
+    };
 </script>
 </body>
 </html>
